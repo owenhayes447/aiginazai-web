@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 320">
+<rect width="520" height="320" rx="14" fill="#eaf5ff"/>
+<rect x="172" y="15" width="176" height="290" rx="23" fill="white" stroke="#203f5b" stroke-width="6"/>
+<rect x="236" y="24" width="48" height="7" rx="4" fill="#203f5b"/>
+<path fill="#97d2ff" d="M183 48H337V196H183Z"/><circle cx="284" cy="92" r="22" fill="#fff3c9"/>
+<path fill="#4585c0" d="M183 112 239 138 310 91 337 112V196H183Z"/>
+<path fill="#204d79" d="M183 145 252 164 337 128V196H183Z"/>
+<circle cx="260" cy="123" r="21" fill="white"/><path fill="#147abe" d="M255 113 270 123 255 133Z"/>
+<rect x="193" y="214" width="134" height="43" rx="7" fill="#eaf5ff" stroke="#1178c4"/>
+<text x="260" y="241" fill="#076ab5" font-family="Arial" font-size="17" text-anchor="middle">Copy link</text>
+<path stroke="#203f5b" stroke-width="5" stroke-linecap="round" d="M235 290H285"/></svg>

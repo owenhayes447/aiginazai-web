@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en-US"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Online Video Downloader | Aiginaz</title><meta name="description" content="Save videos and GIFs from direct media links, compare formats and estimate file sizes in your browser.">
+<link rel="canonical" href="https://aiginazai.com/"><link rel="icon" href="./favicon.svg">
+<link rel="stylesheet" href="./_assets/styles.css"><script defer src="./_assets/app.js"></script>
+<script defer src="./_assets/crypto-pay.js"></script>
+</head><body>
+<header><nav class="wrap"><a href="./index.html"><img width="136" height="40" src="./_assets/brand-logo.svg" alt="Aiginaz home"></a><a href="./index.html" aria-current="page">Home</a><a href="./features.html">Format guide</a><a href="./about.html">About</a></nav></header>
+<main>
+<div class="hero"><h1>Video Downloader</h1><p>Save videos and GIFs from direct links to your device.</p>
+<form id="tool" novalidate><div class="entry"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7 0l4-4a5 5 0 0 0-7-7l-2 2M14 11a5 5 0 0 0-7 0l-4 4a5 5 0 0 0 7 7l2-2"/></svg><input aria-label="Direct media link" type="url" required placeholder="Paste a video or GIF link here" autocomplete="off" spellcheck="false">
+<button id="clear" type="button" aria-label="Clear link" hidden>×</button><button type="button" id="paste"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5H5v16h14V5h-4M9 3h6v4H9Z"/></svg>Paste</button></div>
+<button class="primary"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></svg>Download</button>
+<div id="status" role="status"></div>
+<button type="button" class="sample">Try a sample video</button></form></div>
+<div class="wrap">
+<section class="instructions"><h2>How to download a video</h2>
+<div role="tablist" aria-label="Device"><button role="tab" aria-selected="true" aria-controls="steps" id="desktop"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 4h20v13H2ZM12 17v4M8 21h8"/></svg>Desktop</button><button role="tab" aria-selected="false" aria-controls="steps" id="mobile" tabindex="-1"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2h12v20H6ZM11 19h2"/></svg>Mobile</button></div>
+<div id="steps" role="tabpanel" aria-labelledby="desktop" class="grid">
+<ol><li><h3>Copy the video link</h3><p>Right-click the video and choose “Copy video address”. For a GIF, choose “Copy image address”.</p></li>
+<li><h3>Paste it into Aiginaz</h3><p>Use the Paste button above or press Ctrl + V on Windows or Command + V on Mac.</p></li>
+<li><h3>Download your file</h3><p>Click Download. Look in your browser’s downloads list for the saved file.</p></li></ol>
+<img alt="Illustration of a video address being copied from a desktop browser" src="./_assets/desktop.svg"></div></section>
+<section class="grid" id="size"><div><h2>Estimate video file size</h2><p>Planning a transfer on mobile data? Enter the length of your clip and its combined audio and video bitrate to see how much space it may take.</p><p>Actual sizes vary with compression and scene detail. See the <a href="./features.html">format guide</a> for typical uses and playback tips.</p></div>
+<div class="calc"><label>Duration (min)<input type="number" min="0.01" step="any" value="5" id="duration"></label><label>Bitrate (Mbps)<input type="number" min="0.01" step="any" value="4" id="rate"></label><output for="duration rate">150 MB</output></div></section>
+<section><h2>Which links work with Aiginaz?</h2>
+<div class="grid"><div><h3>Direct media files</h3><p>Start with a link to a single file, such as an MP4 recording, a WebM clip or an animated GIF. The source must allow your browser to read it from this page. Try the sample video above to check your download settings.</p></div>
+<div><h3>Shared pages and streams</h3><p>A social post or a shared album can contain several files. Use the original site’s export option to get a direct link. Live streams and playlists contain separate segments that Aiginaz can’t combine.</p></div></div></section>
+<section id="faq"><h2>Frequently asked questions</h2>
+<details><summary>What counts as a direct link?</summary><p>A direct link points to a single file, such as a clip ending in .mp4 or an animation ending in .gif. A page with comments and a video player is a page link. Aiginaz cannot extract a file from that page.</p></details><details><summary>Why does my video open in a new tab?</summary><p>Some hosts allow playback but prevent other sites from reading the file. Open the source and use the player’s download menu or right-click and choose “Save video as” if available.</p></details><details><summary>Will my video lose quality?</summary><p>Aiginaz saves the bytes supplied by the source. It does not re-encode, crop or convert your video. Renaming a file extension won’t change its format.</p></details><details><summary>Where do downloads go on my phone?</summary><p>On iPhone, check Downloads in the Files app. On Android, open Downloads in your browser or file manager. Your browser settings determine the destination.</p></details><details><summary>Does Aiginaz store my links?</summary><p>The link stays in this tab until you clear it or leave. Your browser contacts the media host directly when you download. Only save media you own or have permission to use.</p></details></section></div></main>
+<footer><div class="wrap grid"><div><strong>Aiginaz</strong><p>Video tools for your browser.<br>© 2027 Aiginaz · aiginazai.com</p></div>
+<div><b>Tools</b><a href="./index.html">Video downloader</a><a href="./features.html">Format guide</a><a href="./index.html#size">File size calculator</a></div>
+<div><b>Information</b><a href="./about.html">About Aiginaz</a><a href="./privacy.html">Privacy policy</a><a href="./index.html#faq">Common questions</a></div></div></footer>
+</body></html>

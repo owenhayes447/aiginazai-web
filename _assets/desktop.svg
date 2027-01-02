@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="320" viewBox="0 0 520 320">
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#6ac0ff"/><stop offset="1" stop-color="#fff5ce"/></linearGradient>
+<clipPath id="frame"><rect x="69" y="85" width="382" height="181" rx="6"/></clipPath>
+</defs>
+<rect width="520" height="320" rx="14" fill="#eaf5ff"/>
+<rect x="46" y="32" width="428" height="260" rx="11" fill="#c6e2f6"/>
+<rect x="46" y="27" width="428" height="259" rx="11" fill="white" stroke="#bfd8eb"/>
+<g fill="#b9ccdc"><circle cx="66" cy="54" r="4"/><circle cx="80" cy="54" r="4"/><circle cx="94" cy="54" r="4"/></g>
+<rect x="115" y="39" width="334" height="31" rx="6" fill="#edf8ff" stroke="#1da1f2"/>
+<text x="129" y="59" font-family="Arial" font-size="14" fill="#195e96">https://aiginazai.com/_assets/sunset.mp4</text>
+<g clip-path="url(#frame)"><path fill="url(#sky)" d="M60 80H460V270H60Z"/><circle cx="342" cy="148" r="32" fill="#fff3c9"/>
+<path fill="#80b3dc" d="M60 210 187 137 253 186 300 154 339 172 412 121 460 167V270H60"/>
+<path fill="#5494cc" d="M60 146 159 190 190 177 300 212 389 158 460 183V270H60"/>
+<path fill="#296698" d="M60 240 154 191 251 227 357 203 460 150V270H60"/>
+<path fill="#153f6a" d="M60 198Q212 267 460 202V270H60"/>
+<circle cx="260" cy="175" r="28" fill="white" opacity=".94"/><path fill="#147abe" d="M253 162 273 175 253 188Z"/>
+<path stroke="white" stroke-width="3" opacity=".5" d="M90 247H428"/><path stroke="white" stroke-width="3" d="M90 247H208"/><circle cx="208" cy="247" r="5" fill="white"/></g>
+<path d="M388 59 394 90 401 82 408 94 415 90 407 78 418 77Z" fill="#213749" stroke="white" stroke-width="2"/></svg>
